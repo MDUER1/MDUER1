@@ -23,9 +23,9 @@ I'm always looking for new opportunities🚀!
 
 ## Recent GitHub activity
 
-![90-day snapshot of my GitHub contribution graph](https://raw.githubusercontent.com/MDUER1/MDUER1/6d23073c25a2c1c92e6214ccda2262cc14c93878/assets/activity-90d.svg)
+![90-day snapshot of my GitHub contribution graph](https://raw.githubusercontent.com/MDUER1/MDUER1/beadbb7922200d245a4908ec59588bba9fb0bae7/assets/activity-90d.svg)
 
-Snapshot of GitHub’s own daily contribution totals, including counts from private repositories. No repository details are included.
+_Daily totals from GitHub. Private repository names and details are not shown._
 
 Fun Facts:
 - 👨‍🍳 I enjoy cooking.
