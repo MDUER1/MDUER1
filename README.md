@@ -15,11 +15,17 @@ My main tech stack includes SQL, R, Python and C++ along with their associated l
 
 I work well independently but excel in collaborative environments.
 
-📌 Some projects are pinned below, so feel free to check them out!
+📌 [Explore my public repositories](https://github.com/MDUER1?tab=repositories).
 
 And if you'd like to connect - reach out on LinkedIn or Gmail.
 
 I'm always looking for new opportunities🚀!
+
+## Recent GitHub activity
+
+![Public GitHub activity over the last 90 days](https://raw.githubusercontent.com/MDUER1/MDUER1/main/assets/activity-90d.svg)
+
+Counts commits, opened pull requests, and issues in my public repositories. Updated daily.
 
 Fun Facts:
 - 👨‍🍳 I enjoy cooking.
