@@ -1,0 +1,29 @@
+name: Refresh 90-day activity chart
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 5 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity-chart
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Fetch and run the profile chart script
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H 'Accept: application/vnd.github.raw+json' \
+            "${GITHUB_API_URL}/repos/${GITHUB_REPOSITORY}/contents/scripts/profile_activity.py?ref=${GITHUB_SHA}" \
+            --output profile_activity.py
+          python3 profile_activity.py
