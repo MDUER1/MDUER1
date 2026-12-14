@@ -93,10 +93,24 @@ def main():
     if base64.b64decode(previous["content"]) == svg:
         print("The 90-day snapshot is unchanged.")
         return
-    api(dest, payload={"message": "Publish the 90-day GitHub contribution snapshot",
-                       "sha": previous["sha"],
-                       "content": base64.b64encode(svg).decode("ascii")})
-    print("Published 90 verified daily contributions counts.")
+    result = api(dest, payload={"message": "Publish the 90-day GitHub contribution snapshot",
+                                "sha": previous["sha"],
+                                "content": base64.b64encode(svg).decode("ascii")})
+    # Address each SVG by its commit so GitHub never reuses a cached older image.
+    revision = result["commit"]["sha"]
+    repo = os.environ["GITHUB_REPOSITORY"]
+    readme_path = f"/repos/{repo}/contents/README.md"
+    readme = api(readme_path)
+    old = base64.b64decode(readme["content"]).decode("utf-8")
+    prefix = f"https://raw.githubusercontent.com/{repo}/"
+    pattern = re.escape(prefix) + r"[A-Za-z0-9._-]+/" + re.escape(PATH)
+    new, replaced = re.subn(pattern, f"{prefix}{revision}/{PATH}", old)
+    if replaced != 1:
+        raise RuntimeError("Could not uniquely find the profile chart image in README.md.")
+    api(readme_path, payload={"message": "Point the profile to the current contribution chart",
+                              "sha": readme["sha"],
+                              "content": base64.b64encode(new.encode("utf-8")).decode("ascii")})
+    print("Published 90 verified daily contribution counts and refreshed the profile image link.")
 
 
 if __name__ == "__main__":
