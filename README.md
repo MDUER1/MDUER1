@@ -1,3 +1,6 @@
+<a id="recent-github-activity"></a>
+<img align="right" width="23%" vspace="16" src="https://raw.githubusercontent.com/MDUER1/MDUER1/1043c21532cdfaac0c22b7b187e89033222d6c54/assets/activity-90d.svg" alt="90-day GitHub activity, including private counts without repository details">
+
 <div id="toc">
   <ul style="list-style: none">
     <summary>
@@ -6,9 +9,6 @@
   </ul>
 </div>
 
-
-<a id="recent-github-activity"></a>
-<img align="right" width="23%" src="https://raw.githubusercontent.com/MDUER1/MDUER1/1043c21532cdfaac0c22b7b187e89033222d6c54/assets/activity-90d.svg" alt="90-day GitHub activity, including private counts without repository details">
 
 🎓I'm a student at UCPH, studying economics and mathematics.
 
