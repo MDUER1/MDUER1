@@ -23,7 +23,9 @@ I'm always looking for new opportunities🚀!
 
 ## Recent GitHub activity
 
-<img src="https://raw.githubusercontent.com/MDUER1/MDUER1/6e8b28895e04d1195b444763ed2bdeb9b73dfba1/assets/activity-90d.svg" alt="90-day snapshot of my GitHub contribution graph" width="100%">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MDUER1/MDUER1/6e8b28895e04d1195b444763ed2bdeb9b73dfba1/assets/activity-90d.svg" alt="90-day snapshot of my GitHub contribution graph" width="50%">
+</p>
 
 _Daily totals from GitHub. Private repository names and details are not shown._
 
