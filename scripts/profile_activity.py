@@ -44,13 +44,14 @@ def render(days, counts):
                 f'height="{size}" rx="{4 if size > 16 else 3}">{hint}</rect>')
 
     width, height, pad, right = 202, 414, 26, 188
+    top_inset = 35
     columns = 4
     rows = (len(days) + columns - 1) // columns
     leading = (columns * rows - len(days)) // 2
     size, row_pitch, top = 11, 13, 65
     column_pitch = 18
     svg = [
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title description">',
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height + top_inset}" viewBox="0 0 {width} {height + top_inset}" role="img" aria-labelledby="title description">',
         f'<title id="title">{total:,} GitHub contributions in 90 days</title>',
         f'<desc id="description">{html.escape(period)} (UTC). Each square is one day, ordered left to right across each row, from top to bottom.</desc>',
         '<style>',
@@ -59,6 +60,7 @@ def render(days, counts):
         '.cell{stroke:#1f2328;stroke-opacity:.08}.l0{fill:#ebedf0}.l1{fill:#9be9a8}.l2{fill:#40c463}.l3{fill:#30a14e}.l4{fill:#216e39}',
         '@media(prefers-color-scheme:dark){.panel{fill:#0d1117;stroke:#30363d}.primary{fill:#f0f6fc}.secondary{fill:#9198a1}.rule{stroke:#30363d}.cell{stroke:#f0f6fc;stroke-opacity:.09}.l0{fill:#161b22}.l1{fill:#0e4429}.l2{fill:#006d32}.l3{fill:#26a641}.l4{fill:#39d353}}',
         '</style>',
+        f'<g transform="translate(0 {top_inset})">',
         f'<rect class="panel" x="12.5" y=".5" width="{width - 13}" height="{height - 1}" rx="10"/>',
         f'<text class="primary" x="{pad}" y="23" font-size="15" font-weight="600">{total:,} contributions</text>',
         f'<text class="secondary" x="{pad}" y="42" font-size="10">90-day activity · {end:%b} {end.day}, {end:%Y}</text>',
@@ -78,7 +80,7 @@ def render(days, counts):
     svg.extend(cell(67 + 16 * i, 376, i, 11) for i in range(5))
     svg.append(f'<text class="secondary" x="{right}" y="385" text-anchor="end">More</text>')
     svg.append('<text class="secondary" x="107" y="402" text-anchor="middle" font-size="10">Public and private counts</text>')
-    return "\n".join(svg + ["</svg>", ""])
+    return "\n".join(svg + ["</g>", "</svg>", ""])
 
 
 def main():
