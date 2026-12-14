@@ -39,6 +39,15 @@ def search(path, query):
             return
 
 
+def paged(path, params):
+    for page in range(1, 21):
+        data = api(path, {**params, "per_page": 100, "page": page})
+        yield from data
+        if len(data) < 100:
+            return
+    raise RuntimeError("Too many results; leaving chart unchanged.")
+
+
 def render(days, counts):
     total = sum(counts.values())
     title = "Public GitHub activity"
@@ -75,12 +84,19 @@ def main():
     seen = set()
     # Use UTC-padded search bounds, then filter exact UTC days locally.
     since = (days[0] - dt.timedelta(days=1)).isoformat()
-    for item in search("/search/commits", f"author:{owner} author-date:>={since}"):
-        # Never publish activity from a private repository; de-duplicate forks by SHA.
-        if item["repository"].get("private") is not False or item["sha"] in seen:
+    repos = paged(f"/users/{owner}/repos", {"type": "owner"})
+    for repo in repos:
+        if repo.get("private") is not False or repo.get("fork") or repo["size"] == 0:
             continue
-        seen.add(item["sha"])
-        add(item["commit"]["author"]["date"])
+        try:
+            for item in paged(f"/repos/{repo['full_name']}/commits",
+                              {"author": owner, "since": since + "T00:00:00Z"}):
+                if item["sha"] not in seen:
+                    seen.add(item["sha"])
+                    add(item["commit"]["author"]["date"])
+        except urllib.error.HTTPError as error:
+            if error.code != 409:  # GitHub represents an empty repository as 409.
+                raise
 
     for kind in ("issue", "pr"):
         for item in search("/search/issues", f"author:{owner} is:public is:{kind} created:>={since}"):
