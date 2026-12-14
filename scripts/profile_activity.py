@@ -26,23 +26,54 @@ def api(path, payload=None):
 
 def render(days, counts):
     total = sum(counts.values())
-    title = "GitHub contributions"
-    detail = f"{days[0].isoformat()} to {days[-1].isoformat()} UTC · {total} contributions"
-    color = ["#263449", "#105c42", "#16815b", "#22b77f", "#54e1a3"]
+    start, end = days[0], days[-1]
+    first = start - dt.timedelta(days=(start.weekday() + 1) % 7)
+    period = (f"{start:%b} {start.day} – {end:%b} {end.day}, {end:%Y}"
+              if start.year == end.year else
+              f"{start:%b} {start.day}, {start:%Y} – {end:%b} {end.day}, {end:%Y}")
+    positive = sorted(n for n in counts.values() if n > 0)
+
+    def level(n):
+        if not n:
+            return 0
+        # Evenly divide nonzero days while keeping equal counts the same color.
+        return 1 + sum(n > positive[(len(positive) - 1) * q // 4] for q in (1, 2, 3))
+
+    def cell(x, y, color, label=""):
+        hint = f"<title>{html.escape(label)}</title>" if label else ""
+        return f'<rect class="cell l{color}" x="{x}" y="{y}" width="12" height="12" rx="2">{hint}</rect>'
+
     svg = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="424" height="174" viewBox="0 0 424 174" role="img" aria-labelledby="title desc">',
-        f'<title id="title">{title} · last 90 days</title>',
-        f'<desc id="desc">{html.escape(detail)}. Daily totals from the GitHub contribution graph.</desc>',
-        '<rect x="1" y="1" width="422" height="172" rx="14" fill="#101a2b" stroke="#304058"/>',
-        f'<text x="20" y="31" fill="#f3f6fc" font-family="system-ui,sans-serif" font-size="17" font-weight="650">{title} · last 90 days</text>',
-        f'<text x="20" y="53" fill="#b9c9de" font-family="system-ui,sans-serif" font-size="11">{detail}</text>',
+        '<svg xmlns="http://www.w3.org/2000/svg" width="310" height="206" viewBox="0 0 310 206" role="img" aria-labelledby="title description">',
+        f'<title id="title">{total:,} GitHub contributions in 90 days</title>',
+        f'<desc id="description">{html.escape(period)} (UTC). Each square shows one day; columns start on Sunday.</desc>',
+        '<style>',
+        'svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:10px;color-scheme:light dark}',
+        '.panel{fill:#fff;stroke:#d0d7de}.primary{fill:#1f2328}.secondary{fill:#59636e}',
+        '.cell{stroke:#1f2328;stroke-opacity:.08}.l0{fill:#ebedf0}.l1{fill:#9be9a8}.l2{fill:#40c463}.l3{fill:#30a14e}.l4{fill:#216e39}',
+        '@media(prefers-color-scheme:dark){.panel{fill:#0d1117;stroke:#30363d}.primary{fill:#f0f6fc}.secondary{fill:#9198a1}.cell{stroke:#f0f6fc;stroke-opacity:.09}.l0{fill:#161b22}.l1{fill:#0e4429}.l2{fill:#006d32}.l3{fill:#26a641}.l4{fill:#39d353}}',
+        '</style>',
+        '<rect class="panel" x=".5" y=".5" width="309" height="205" rx="8"/>',
+        f'<text class="primary" x="16" y="25" font-size="15" font-weight="600">{total:,} contributions</text>',
+        f'<text class="secondary" x="16" y="44" font-size="11">{period} · 90 days</text>',
+        '<path d="M16 53H294" stroke="currentColor" opacity=".14"/>',
     ]
-    for i, day in enumerate(days):
-        n = counts[day]
-        level = 0 if n == 0 else 1 if n < 3 else 2 if n < 6 else 3 if n < 10 else 4
-        svg.append(f'<rect x="{20 + (i % 30) * 13}" y="{70 + (i // 30) * 14}" width="10" height="10" rx="2" fill="{color[level]}"><title>{day.isoformat()}: {n}</title></rect>')
-    svg.append('<text x="20" y="139" fill="#b9c9de" font-family="system-ui,sans-serif" font-size="11">Daily totals from the GitHub contribution graph</text>')
-    svg.append('<text x="20" y="156" fill="#b9c9de" font-family="system-ui,sans-serif" font-size="10">Oldest → newest, left to right</text>')
+    for row, name in ((1, "Mon"), (3, "Wed"), (5, "Fri")):
+        svg.append(f'<text class="secondary" x="16" y="{83 + row * 15}">{name}</text>')
+
+    last_column = None
+    for date in days:
+        column, row = divmod((date - first).days, 7)
+        x, y = 44 + 17 * column, 74 + 15 * row
+        if (date == start or date.day == 1) and (last_column is None or column - last_column >= 2):
+            svg.append(f'<text class="secondary" x="{x}" y="66">{date:%b}</text>')
+            last_column = column
+        n = counts[date]
+        svg.append(cell(x, y, level(n), f"{date.isoformat()}: {n}"))
+
+    svg.append('<text class="secondary" x="177" y="188">Less</text>')
+    svg.extend(cell(201 + 14 * i, 178, i) for i in range(5))
+    svg.append('<text class="secondary" x="274" y="188">More</text>')
     return "\n".join(svg + ["</svg>", ""])
 
 
