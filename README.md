@@ -7,6 +7,9 @@
 </div>
 
 
+<a id="recent-github-activity"></a>
+<img align="right" width="23%" src="https://raw.githubusercontent.com/MDUER1/MDUER1/1043c21532cdfaac0c22b7b187e89033222d6c54/assets/activity-90d.svg" alt="90-day GitHub activity, including private counts without repository details">
+
 🎓I'm a student at UCPH, studying economics and mathematics.
 
 💡 I build and develop projects focused on finance and other areas that pique my interest.
@@ -20,14 +23,6 @@ I work well independently but excel in collaborative environments.
 And if you'd like to connect - reach out on LinkedIn or Gmail.
 
 I'm always looking for new opportunities🚀!
-
-## Recent GitHub activity
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/MDUER1/MDUER1/6e8b28895e04d1195b444763ed2bdeb9b73dfba1/assets/activity-90d.svg" alt="90-day snapshot of my GitHub contribution graph" width="50%">
-</p>
-
-_Daily totals from GitHub. Private repository names and details are not shown._
 
 Fun Facts:
 - 👨‍🍳 I enjoy cooking.
