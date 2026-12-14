@@ -1,8 +1,13 @@
-name: Refresh 90-day activity chart
+name: Publish 90-day contribution snapshot
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '37 5 * * *'
+    inputs:
+      end:
+        description: Last date from the GitHub contribution graph (YYYY-MM-DD, UTC)
+        required: true
+      counts:
+        description: Exactly 90 comma-separated daily totals, oldest to newest
+        required: true
 
 permissions:
   contents: write
@@ -19,6 +24,8 @@ jobs:
       - name: Fetch and run the profile chart script
         env:
           GH_TOKEN: ${{ github.token }}
+          SNAPSHOT_END: ${{ inputs.end }}
+          SNAPSHOT_COUNTS: ${{ inputs.counts }}
         run: |
           set -euo pipefail
           curl --fail --silent --show-error \
