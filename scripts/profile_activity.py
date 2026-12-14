@@ -5,6 +5,7 @@ import datetime as dt
 import html
 import json
 import os
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -87,14 +88,21 @@ def main():
 
     repo = os.environ["GITHUB_REPOSITORY"]
     dest = f"/repos/{repo}/contents/{PATH}"
-    previous = api(dest)
+    try:
+        previous = api(dest)
+    except urllib.error.HTTPError as error:
+        if error.code != 404:
+            raise
+        previous = None
     svg = render(days, counts).encode("utf-8")
-    if base64.b64decode(previous["content"]) == svg:
+    if previous and base64.b64decode(previous["content"]) == svg:
         print("Chart is current.")
         return
-    api(dest, payload={"message": "Refresh the 90-day public activity chart",
-                       "sha": previous["sha"],
-                       "content": base64.b64encode(svg).decode("ascii")})
+    payload = {"message": "Refresh the 90-day public activity chart",
+               "content": base64.b64encode(svg).decode("ascii")}
+    if previous:
+        payload["sha"] = previous["sha"]
+    api(dest, payload=payload)
     print(f"Published {len(days)} UTC days of public activity.")
 
 
