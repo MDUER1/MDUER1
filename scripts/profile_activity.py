@@ -43,42 +43,41 @@ def render(days, counts):
         return (f'<rect class="cell l{color}" x="{x:.2f}" y="{y}" width="{size}" '
                 f'height="{size}" rx="{4 if size > 16 else 3}">{hint}</rect>')
 
-    width, height, pad = 880, 204, 28
-    right = width - pad
-    rows = 4
-    columns = (len(days) + rows - 1) // rows
+    width, height, pad, right = 202, 414, 26, 188
+    columns = 4
+    rows = (len(days) + columns - 1) // columns
     leading = (columns * rows - len(days)) // 2
-    size, row_pitch, top = 20, 25, 68
-    column_pitch = (right - pad - size) / (columns - 1)
+    size, row_pitch, top = 11, 13, 65
+    column_pitch = 18
     svg = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title description">',
         f'<title id="title">{total:,} GitHub contributions in 90 days</title>',
-        f'<desc id="description">{html.escape(period)} (UTC). Each square is one day, ordered down each column and then left to right.</desc>',
+        f'<desc id="description">{html.escape(period)} (UTC). Each square is one day, ordered left to right across each row, from top to bottom.</desc>',
         '<style>',
-        'svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;color-scheme:light dark}',
+        'svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:11px;color-scheme:light dark}',
         '.panel{fill:#fff;stroke:#d0d7de}.primary{fill:#1f2328}.secondary{fill:#59636e}.rule{stroke:#d8dee4}',
         '.cell{stroke:#1f2328;stroke-opacity:.08}.l0{fill:#ebedf0}.l1{fill:#9be9a8}.l2{fill:#40c463}.l3{fill:#30a14e}.l4{fill:#216e39}',
         '@media(prefers-color-scheme:dark){.panel{fill:#0d1117;stroke:#30363d}.primary{fill:#f0f6fc}.secondary{fill:#9198a1}.rule{stroke:#30363d}.cell{stroke:#f0f6fc;stroke-opacity:.09}.l0{fill:#161b22}.l1{fill:#0e4429}.l2{fill:#006d32}.l3{fill:#26a641}.l4{fill:#39d353}}',
         '</style>',
-        f'<rect class="panel" x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="12"/>',
-        f'<text class="primary" x="{pad}" y="31" font-size="22" font-weight="600">{total:,} contributions</text>',
-        f'<text class="secondary" x="{right}" y="31" text-anchor="end">{period}</text>',
-        f'<path class="rule" d="M{pad} 44H{right} M{pad} 174H{right}"/>',
+        f'<rect class="panel" x="12.5" y=".5" width="{width - 13}" height="{height - 1}" rx="10"/>',
+        f'<text class="primary" x="{pad}" y="23" font-size="15" font-weight="600">{total:,} contributions</text>',
+        f'<text class="secondary" x="{pad}" y="42" font-size="10">90-day activity · {end:%b} {end.day}, {end:%Y}</text>',
+        f'<path class="rule" d="M{pad} 53H{right} M{pad} 367H{right}"/>',
     ]
-    last_column = None
+    last_row = None
     for index, date in enumerate(days):
-        column, row = divmod(index + leading, rows)
-        x, y = pad + column_pitch * column, top + row_pitch * row
-        if (date == start or date.day == 1) and (last_column is None or column - last_column >= 1):
-            svg.append(f'<text class="secondary" x="{x:.2f}" y="60" font-weight="500">{date:%b}</text>')
-            last_column = column
+        row, column = divmod(index + leading, columns)
+        x, y = 81 + column_pitch * column, top + row_pitch * row
+        if (date == start or date.day == 1) and row != last_row:
+            svg.append(f'<text class="secondary" x="{pad}" y="{y + 9}" font-weight="500">{date:%b}</text>')
+            last_row = row
         n = counts[date]
         svg.append(cell(x, y, level(n), size, f"{date.isoformat()}: {n}"))
 
-    svg.append(f'<text class="secondary" x="{pad}" y="194">90-day snapshot · Public and private counts</text>')
-    svg.append(f'<text class="secondary" x="{right - 150}" y="194" text-anchor="end">Less</text>')
-    svg.extend(cell(right - 140 + 20 * i, 182, i, 15) for i in range(5))
-    svg.append(f'<text class="secondary" x="{right}" y="194" text-anchor="end">More</text>')
+    svg.append(f'<text class="secondary" x="{pad}" y="385">Less</text>')
+    svg.extend(cell(67 + 16 * i, 376, i, 11) for i in range(5))
+    svg.append(f'<text class="secondary" x="{right}" y="385" text-anchor="end">More</text>')
+    svg.append('<text class="secondary" x="107" y="402" text-anchor="middle" font-size="10">Public and private counts</text>')
     return "\n".join(svg + ["</svg>", ""])
 
 

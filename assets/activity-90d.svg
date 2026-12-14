@@ -1,116 +1,116 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="204" viewBox="0 0 880 204" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="202" height="414" viewBox="0 0 202 414" role="img" aria-labelledby="title description">
 <title id="title">294 GitHub contributions in 90 days</title>
-<desc id="description">Sep 16 – Dec 14, 2026 (UTC). Each square is one day, ordered down each column and then left to right.</desc>
+<desc id="description">Sep 16 – Dec 14, 2026 (UTC). Each square is one day, ordered left to right across each row, from top to bottom.</desc>
 <style>
-svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;color-scheme:light dark}
+svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:11px;color-scheme:light dark}
 .panel{fill:#fff;stroke:#d0d7de}.primary{fill:#1f2328}.secondary{fill:#59636e}.rule{stroke:#d8dee4}
 .cell{stroke:#1f2328;stroke-opacity:.08}.l0{fill:#ebedf0}.l1{fill:#9be9a8}.l2{fill:#40c463}.l3{fill:#30a14e}.l4{fill:#216e39}
 @media(prefers-color-scheme:dark){.panel{fill:#0d1117;stroke:#30363d}.primary{fill:#f0f6fc}.secondary{fill:#9198a1}.rule{stroke:#30363d}.cell{stroke:#f0f6fc;stroke-opacity:.09}.l0{fill:#161b22}.l1{fill:#0e4429}.l2{fill:#006d32}.l3{fill:#26a641}.l4{fill:#39d353}}
 </style>
-<rect class="panel" x=".5" y=".5" width="879" height="203" rx="12"/>
-<text class="primary" x="28" y="31" font-size="22" font-weight="600">294 contributions</text>
-<text class="secondary" x="852" y="31" text-anchor="end">Sep 16 – Dec 14, 2026</text>
-<path class="rule" d="M28 44H852 M28 174H852"/>
-<text class="secondary" x="28.00" y="60" font-weight="500">Sep</text>
-<rect class="cell l0" x="28.00" y="93" width="20" height="20" rx="4"><title>2026-09-16: 0</title></rect>
-<rect class="cell l0" x="28.00" y="118" width="20" height="20" rx="4"><title>2026-09-17: 0</title></rect>
-<rect class="cell l0" x="28.00" y="143" width="20" height="20" rx="4"><title>2026-09-18: 0</title></rect>
-<rect class="cell l0" x="64.55" y="68" width="20" height="20" rx="4"><title>2026-09-19: 0</title></rect>
-<rect class="cell l0" x="64.55" y="93" width="20" height="20" rx="4"><title>2026-09-20: 0</title></rect>
-<rect class="cell l0" x="64.55" y="118" width="20" height="20" rx="4"><title>2026-09-21: 0</title></rect>
-<rect class="cell l0" x="64.55" y="143" width="20" height="20" rx="4"><title>2026-09-22: 0</title></rect>
-<rect class="cell l0" x="101.09" y="68" width="20" height="20" rx="4"><title>2026-09-23: 0</title></rect>
-<rect class="cell l0" x="101.09" y="93" width="20" height="20" rx="4"><title>2026-09-24: 0</title></rect>
-<rect class="cell l0" x="101.09" y="118" width="20" height="20" rx="4"><title>2026-09-25: 0</title></rect>
-<rect class="cell l0" x="101.09" y="143" width="20" height="20" rx="4"><title>2026-09-26: 0</title></rect>
-<rect class="cell l0" x="137.64" y="68" width="20" height="20" rx="4"><title>2026-09-27: 0</title></rect>
-<rect class="cell l0" x="137.64" y="93" width="20" height="20" rx="4"><title>2026-09-28: 0</title></rect>
-<rect class="cell l0" x="137.64" y="118" width="20" height="20" rx="4"><title>2026-09-29: 0</title></rect>
-<rect class="cell l0" x="137.64" y="143" width="20" height="20" rx="4"><title>2026-09-30: 0</title></rect>
-<text class="secondary" x="174.18" y="60" font-weight="500">Oct</text>
-<rect class="cell l0" x="174.18" y="68" width="20" height="20" rx="4"><title>2026-10-01: 0</title></rect>
-<rect class="cell l0" x="174.18" y="93" width="20" height="20" rx="4"><title>2026-10-02: 0</title></rect>
-<rect class="cell l0" x="174.18" y="118" width="20" height="20" rx="4"><title>2026-10-03: 0</title></rect>
-<rect class="cell l0" x="174.18" y="143" width="20" height="20" rx="4"><title>2026-10-04: 0</title></rect>
-<rect class="cell l0" x="210.73" y="68" width="20" height="20" rx="4"><title>2026-10-05: 0</title></rect>
-<rect class="cell l0" x="210.73" y="93" width="20" height="20" rx="4"><title>2026-10-06: 0</title></rect>
-<rect class="cell l0" x="210.73" y="118" width="20" height="20" rx="4"><title>2026-10-07: 0</title></rect>
-<rect class="cell l0" x="210.73" y="143" width="20" height="20" rx="4"><title>2026-10-08: 0</title></rect>
-<rect class="cell l0" x="247.27" y="68" width="20" height="20" rx="4"><title>2026-10-09: 0</title></rect>
-<rect class="cell l0" x="247.27" y="93" width="20" height="20" rx="4"><title>2026-10-10: 0</title></rect>
-<rect class="cell l0" x="247.27" y="118" width="20" height="20" rx="4"><title>2026-10-11: 0</title></rect>
-<rect class="cell l0" x="247.27" y="143" width="20" height="20" rx="4"><title>2026-10-12: 0</title></rect>
-<rect class="cell l0" x="283.82" y="68" width="20" height="20" rx="4"><title>2026-10-13: 0</title></rect>
-<rect class="cell l0" x="283.82" y="93" width="20" height="20" rx="4"><title>2026-10-14: 0</title></rect>
-<rect class="cell l0" x="283.82" y="118" width="20" height="20" rx="4"><title>2026-10-15: 0</title></rect>
-<rect class="cell l0" x="283.82" y="143" width="20" height="20" rx="4"><title>2026-10-16: 0</title></rect>
-<rect class="cell l0" x="320.36" y="68" width="20" height="20" rx="4"><title>2026-10-17: 0</title></rect>
-<rect class="cell l0" x="320.36" y="93" width="20" height="20" rx="4"><title>2026-10-18: 0</title></rect>
-<rect class="cell l0" x="320.36" y="118" width="20" height="20" rx="4"><title>2026-10-19: 0</title></rect>
-<rect class="cell l0" x="320.36" y="143" width="20" height="20" rx="4"><title>2026-10-20: 0</title></rect>
-<rect class="cell l0" x="356.91" y="68" width="20" height="20" rx="4"><title>2026-10-21: 0</title></rect>
-<rect class="cell l0" x="356.91" y="93" width="20" height="20" rx="4"><title>2026-10-22: 0</title></rect>
-<rect class="cell l0" x="356.91" y="118" width="20" height="20" rx="4"><title>2026-10-23: 0</title></rect>
-<rect class="cell l0" x="356.91" y="143" width="20" height="20" rx="4"><title>2026-10-24: 0</title></rect>
-<rect class="cell l0" x="393.45" y="68" width="20" height="20" rx="4"><title>2026-10-25: 0</title></rect>
-<rect class="cell l0" x="393.45" y="93" width="20" height="20" rx="4"><title>2026-10-26: 0</title></rect>
-<rect class="cell l0" x="393.45" y="118" width="20" height="20" rx="4"><title>2026-10-27: 0</title></rect>
-<rect class="cell l0" x="393.45" y="143" width="20" height="20" rx="4"><title>2026-10-28: 0</title></rect>
-<rect class="cell l0" x="430.00" y="68" width="20" height="20" rx="4"><title>2026-10-29: 0</title></rect>
-<rect class="cell l0" x="430.00" y="93" width="20" height="20" rx="4"><title>2026-10-30: 0</title></rect>
-<rect class="cell l0" x="430.00" y="118" width="20" height="20" rx="4"><title>2026-10-31: 0</title></rect>
-<text class="secondary" x="430.00" y="60" font-weight="500">Nov</text>
-<rect class="cell l0" x="430.00" y="143" width="20" height="20" rx="4"><title>2026-11-01: 0</title></rect>
-<rect class="cell l0" x="466.55" y="68" width="20" height="20" rx="4"><title>2026-11-02: 0</title></rect>
-<rect class="cell l0" x="466.55" y="93" width="20" height="20" rx="4"><title>2026-11-03: 0</title></rect>
-<rect class="cell l0" x="466.55" y="118" width="20" height="20" rx="4"><title>2026-11-04: 0</title></rect>
-<rect class="cell l0" x="466.55" y="143" width="20" height="20" rx="4"><title>2026-11-05: 0</title></rect>
-<rect class="cell l0" x="503.09" y="68" width="20" height="20" rx="4"><title>2026-11-06: 0</title></rect>
-<rect class="cell l0" x="503.09" y="93" width="20" height="20" rx="4"><title>2026-11-07: 0</title></rect>
-<rect class="cell l0" x="503.09" y="118" width="20" height="20" rx="4"><title>2026-11-08: 0</title></rect>
-<rect class="cell l0" x="503.09" y="143" width="20" height="20" rx="4"><title>2026-11-09: 0</title></rect>
-<rect class="cell l2" x="539.64" y="68" width="20" height="20" rx="4"><title>2026-11-10: 6</title></rect>
-<rect class="cell l2" x="539.64" y="93" width="20" height="20" rx="4"><title>2026-11-11: 6</title></rect>
-<rect class="cell l4" x="539.64" y="118" width="20" height="20" rx="4"><title>2026-11-12: 11</title></rect>
-<rect class="cell l2" x="539.64" y="143" width="20" height="20" rx="4"><title>2026-11-13: 8</title></rect>
-<rect class="cell l1" x="576.18" y="68" width="20" height="20" rx="4"><title>2026-11-14: 4</title></rect>
-<rect class="cell l3" x="576.18" y="93" width="20" height="20" rx="4"><title>2026-11-15: 10</title></rect>
-<rect class="cell l1" x="576.18" y="118" width="20" height="20" rx="4"><title>2026-11-16: 4</title></rect>
-<rect class="cell l1" x="576.18" y="143" width="20" height="20" rx="4"><title>2026-11-17: 4</title></rect>
-<rect class="cell l4" x="612.73" y="68" width="20" height="20" rx="4"><title>2026-11-18: 13</title></rect>
-<rect class="cell l4" x="612.73" y="93" width="20" height="20" rx="4"><title>2026-11-19: 71</title></rect>
-<rect class="cell l1" x="612.73" y="118" width="20" height="20" rx="4"><title>2026-11-20: 2</title></rect>
-<rect class="cell l3" x="612.73" y="143" width="20" height="20" rx="4"><title>2026-11-21: 10</title></rect>
-<rect class="cell l2" x="649.27" y="68" width="20" height="20" rx="4"><title>2026-11-22: 6</title></rect>
-<rect class="cell l2" x="649.27" y="93" width="20" height="20" rx="4"><title>2026-11-23: 7</title></rect>
-<rect class="cell l4" x="649.27" y="118" width="20" height="20" rx="4"><title>2026-11-24: 14</title></rect>
-<rect class="cell l1" x="649.27" y="143" width="20" height="20" rx="4"><title>2026-11-25: 2</title></rect>
-<rect class="cell l2" x="685.82" y="68" width="20" height="20" rx="4"><title>2026-11-26: 5</title></rect>
-<rect class="cell l1" x="685.82" y="93" width="20" height="20" rx="4"><title>2026-11-27: 1</title></rect>
-<rect class="cell l3" x="685.82" y="118" width="20" height="20" rx="4"><title>2026-11-28: 9</title></rect>
-<rect class="cell l3" x="685.82" y="143" width="20" height="20" rx="4"><title>2026-11-29: 9</title></rect>
-<rect class="cell l0" x="722.36" y="68" width="20" height="20" rx="4"><title>2026-11-30: 0</title></rect>
-<text class="secondary" x="722.36" y="60" font-weight="500">Dec</text>
-<rect class="cell l1" x="722.36" y="93" width="20" height="20" rx="4"><title>2026-12-01: 3</title></rect>
-<rect class="cell l2" x="722.36" y="118" width="20" height="20" rx="4"><title>2026-12-02: 8</title></rect>
-<rect class="cell l2" x="722.36" y="143" width="20" height="20" rx="4"><title>2026-12-03: 8</title></rect>
-<rect class="cell l1" x="758.91" y="68" width="20" height="20" rx="4"><title>2026-12-04: 1</title></rect>
-<rect class="cell l2" x="758.91" y="93" width="20" height="20" rx="4"><title>2026-12-05: 7</title></rect>
-<rect class="cell l2" x="758.91" y="118" width="20" height="20" rx="4"><title>2026-12-06: 8</title></rect>
-<rect class="cell l0" x="758.91" y="143" width="20" height="20" rx="4"><title>2026-12-07: 0</title></rect>
-<rect class="cell l4" x="795.45" y="68" width="20" height="20" rx="4"><title>2026-12-08: 12</title></rect>
-<rect class="cell l0" x="795.45" y="93" width="20" height="20" rx="4"><title>2026-12-09: 0</title></rect>
-<rect class="cell l3" x="795.45" y="118" width="20" height="20" rx="4"><title>2026-12-10: 9</title></rect>
-<rect class="cell l4" x="795.45" y="143" width="20" height="20" rx="4"><title>2026-12-11: 13</title></rect>
-<rect class="cell l1" x="832.00" y="68" width="20" height="20" rx="4"><title>2026-12-12: 1</title></rect>
-<rect class="cell l4" x="832.00" y="93" width="20" height="20" rx="4"><title>2026-12-13: 12</title></rect>
-<rect class="cell l3" x="832.00" y="118" width="20" height="20" rx="4"><title>2026-12-14: 10</title></rect>
-<text class="secondary" x="28" y="194">90-day snapshot · Public and private counts</text>
-<text class="secondary" x="702" y="194" text-anchor="end">Less</text>
-<rect class="cell l0" x="712.00" y="182" width="15" height="15" rx="3"></rect>
-<rect class="cell l1" x="732.00" y="182" width="15" height="15" rx="3"></rect>
-<rect class="cell l2" x="752.00" y="182" width="15" height="15" rx="3"></rect>
-<rect class="cell l3" x="772.00" y="182" width="15" height="15" rx="3"></rect>
-<rect class="cell l4" x="792.00" y="182" width="15" height="15" rx="3"></rect>
-<text class="secondary" x="852" y="194" text-anchor="end">More</text>
+<rect class="panel" x="12.5" y=".5" width="189" height="413" rx="10"/>
+<text class="primary" x="26" y="23" font-size="15" font-weight="600">294 contributions</text>
+<text class="secondary" x="26" y="42" font-size="10">90-day activity · Dec 14, 2026</text>
+<path class="rule" d="M26 53H188 M26 367H188"/>
+<text class="secondary" x="26" y="74" font-weight="500">Sep</text>
+<rect class="cell l0" x="99.00" y="65" width="11" height="11" rx="3"><title>2026-09-16: 0</title></rect>
+<rect class="cell l0" x="117.00" y="65" width="11" height="11" rx="3"><title>2026-09-17: 0</title></rect>
+<rect class="cell l0" x="135.00" y="65" width="11" height="11" rx="3"><title>2026-09-18: 0</title></rect>
+<rect class="cell l0" x="81.00" y="78" width="11" height="11" rx="3"><title>2026-09-19: 0</title></rect>
+<rect class="cell l0" x="99.00" y="78" width="11" height="11" rx="3"><title>2026-09-20: 0</title></rect>
+<rect class="cell l0" x="117.00" y="78" width="11" height="11" rx="3"><title>2026-09-21: 0</title></rect>
+<rect class="cell l0" x="135.00" y="78" width="11" height="11" rx="3"><title>2026-09-22: 0</title></rect>
+<rect class="cell l0" x="81.00" y="91" width="11" height="11" rx="3"><title>2026-09-23: 0</title></rect>
+<rect class="cell l0" x="99.00" y="91" width="11" height="11" rx="3"><title>2026-09-24: 0</title></rect>
+<rect class="cell l0" x="117.00" y="91" width="11" height="11" rx="3"><title>2026-09-25: 0</title></rect>
+<rect class="cell l0" x="135.00" y="91" width="11" height="11" rx="3"><title>2026-09-26: 0</title></rect>
+<rect class="cell l0" x="81.00" y="104" width="11" height="11" rx="3"><title>2026-09-27: 0</title></rect>
+<rect class="cell l0" x="99.00" y="104" width="11" height="11" rx="3"><title>2026-09-28: 0</title></rect>
+<rect class="cell l0" x="117.00" y="104" width="11" height="11" rx="3"><title>2026-09-29: 0</title></rect>
+<rect class="cell l0" x="135.00" y="104" width="11" height="11" rx="3"><title>2026-09-30: 0</title></rect>
+<text class="secondary" x="26" y="126" font-weight="500">Oct</text>
+<rect class="cell l0" x="81.00" y="117" width="11" height="11" rx="3"><title>2026-10-01: 0</title></rect>
+<rect class="cell l0" x="99.00" y="117" width="11" height="11" rx="3"><title>2026-10-02: 0</title></rect>
+<rect class="cell l0" x="117.00" y="117" width="11" height="11" rx="3"><title>2026-10-03: 0</title></rect>
+<rect class="cell l0" x="135.00" y="117" width="11" height="11" rx="3"><title>2026-10-04: 0</title></rect>
+<rect class="cell l0" x="81.00" y="130" width="11" height="11" rx="3"><title>2026-10-05: 0</title></rect>
+<rect class="cell l0" x="99.00" y="130" width="11" height="11" rx="3"><title>2026-10-06: 0</title></rect>
+<rect class="cell l0" x="117.00" y="130" width="11" height="11" rx="3"><title>2026-10-07: 0</title></rect>
+<rect class="cell l0" x="135.00" y="130" width="11" height="11" rx="3"><title>2026-10-08: 0</title></rect>
+<rect class="cell l0" x="81.00" y="143" width="11" height="11" rx="3"><title>2026-10-09: 0</title></rect>
+<rect class="cell l0" x="99.00" y="143" width="11" height="11" rx="3"><title>2026-10-10: 0</title></rect>
+<rect class="cell l0" x="117.00" y="143" width="11" height="11" rx="3"><title>2026-10-11: 0</title></rect>
+<rect class="cell l0" x="135.00" y="143" width="11" height="11" rx="3"><title>2026-10-12: 0</title></rect>
+<rect class="cell l0" x="81.00" y="156" width="11" height="11" rx="3"><title>2026-10-13: 0</title></rect>
+<rect class="cell l0" x="99.00" y="156" width="11" height="11" rx="3"><title>2026-10-14: 0</title></rect>
+<rect class="cell l0" x="117.00" y="156" width="11" height="11" rx="3"><title>2026-10-15: 0</title></rect>
+<rect class="cell l0" x="135.00" y="156" width="11" height="11" rx="3"><title>2026-10-16: 0</title></rect>
+<rect class="cell l0" x="81.00" y="169" width="11" height="11" rx="3"><title>2026-10-17: 0</title></rect>
+<rect class="cell l0" x="99.00" y="169" width="11" height="11" rx="3"><title>2026-10-18: 0</title></rect>
+<rect class="cell l0" x="117.00" y="169" width="11" height="11" rx="3"><title>2026-10-19: 0</title></rect>
+<rect class="cell l0" x="135.00" y="169" width="11" height="11" rx="3"><title>2026-10-20: 0</title></rect>
+<rect class="cell l0" x="81.00" y="182" width="11" height="11" rx="3"><title>2026-10-21: 0</title></rect>
+<rect class="cell l0" x="99.00" y="182" width="11" height="11" rx="3"><title>2026-10-22: 0</title></rect>
+<rect class="cell l0" x="117.00" y="182" width="11" height="11" rx="3"><title>2026-10-23: 0</title></rect>
+<rect class="cell l0" x="135.00" y="182" width="11" height="11" rx="3"><title>2026-10-24: 0</title></rect>
+<rect class="cell l0" x="81.00" y="195" width="11" height="11" rx="3"><title>2026-10-25: 0</title></rect>
+<rect class="cell l0" x="99.00" y="195" width="11" height="11" rx="3"><title>2026-10-26: 0</title></rect>
+<rect class="cell l0" x="117.00" y="195" width="11" height="11" rx="3"><title>2026-10-27: 0</title></rect>
+<rect class="cell l0" x="135.00" y="195" width="11" height="11" rx="3"><title>2026-10-28: 0</title></rect>
+<rect class="cell l0" x="81.00" y="208" width="11" height="11" rx="3"><title>2026-10-29: 0</title></rect>
+<rect class="cell l0" x="99.00" y="208" width="11" height="11" rx="3"><title>2026-10-30: 0</title></rect>
+<rect class="cell l0" x="117.00" y="208" width="11" height="11" rx="3"><title>2026-10-31: 0</title></rect>
+<text class="secondary" x="26" y="217" font-weight="500">Nov</text>
+<rect class="cell l0" x="135.00" y="208" width="11" height="11" rx="3"><title>2026-11-01: 0</title></rect>
+<rect class="cell l0" x="81.00" y="221" width="11" height="11" rx="3"><title>2026-11-02: 0</title></rect>
+<rect class="cell l0" x="99.00" y="221" width="11" height="11" rx="3"><title>2026-11-03: 0</title></rect>
+<rect class="cell l0" x="117.00" y="221" width="11" height="11" rx="3"><title>2026-11-04: 0</title></rect>
+<rect class="cell l0" x="135.00" y="221" width="11" height="11" rx="3"><title>2026-11-05: 0</title></rect>
+<rect class="cell l0" x="81.00" y="234" width="11" height="11" rx="3"><title>2026-11-06: 0</title></rect>
+<rect class="cell l0" x="99.00" y="234" width="11" height="11" rx="3"><title>2026-11-07: 0</title></rect>
+<rect class="cell l0" x="117.00" y="234" width="11" height="11" rx="3"><title>2026-11-08: 0</title></rect>
+<rect class="cell l0" x="135.00" y="234" width="11" height="11" rx="3"><title>2026-11-09: 0</title></rect>
+<rect class="cell l2" x="81.00" y="247" width="11" height="11" rx="3"><title>2026-11-10: 6</title></rect>
+<rect class="cell l2" x="99.00" y="247" width="11" height="11" rx="3"><title>2026-11-11: 6</title></rect>
+<rect class="cell l4" x="117.00" y="247" width="11" height="11" rx="3"><title>2026-11-12: 11</title></rect>
+<rect class="cell l2" x="135.00" y="247" width="11" height="11" rx="3"><title>2026-11-13: 8</title></rect>
+<rect class="cell l1" x="81.00" y="260" width="11" height="11" rx="3"><title>2026-11-14: 4</title></rect>
+<rect class="cell l3" x="99.00" y="260" width="11" height="11" rx="3"><title>2026-11-15: 10</title></rect>
+<rect class="cell l1" x="117.00" y="260" width="11" height="11" rx="3"><title>2026-11-16: 4</title></rect>
+<rect class="cell l1" x="135.00" y="260" width="11" height="11" rx="3"><title>2026-11-17: 4</title></rect>
+<rect class="cell l4" x="81.00" y="273" width="11" height="11" rx="3"><title>2026-11-18: 13</title></rect>
+<rect class="cell l4" x="99.00" y="273" width="11" height="11" rx="3"><title>2026-11-19: 71</title></rect>
+<rect class="cell l1" x="117.00" y="273" width="11" height="11" rx="3"><title>2026-11-20: 2</title></rect>
+<rect class="cell l3" x="135.00" y="273" width="11" height="11" rx="3"><title>2026-11-21: 10</title></rect>
+<rect class="cell l2" x="81.00" y="286" width="11" height="11" rx="3"><title>2026-11-22: 6</title></rect>
+<rect class="cell l2" x="99.00" y="286" width="11" height="11" rx="3"><title>2026-11-23: 7</title></rect>
+<rect class="cell l4" x="117.00" y="286" width="11" height="11" rx="3"><title>2026-11-24: 14</title></rect>
+<rect class="cell l1" x="135.00" y="286" width="11" height="11" rx="3"><title>2026-11-25: 2</title></rect>
+<rect class="cell l2" x="81.00" y="299" width="11" height="11" rx="3"><title>2026-11-26: 5</title></rect>
+<rect class="cell l1" x="99.00" y="299" width="11" height="11" rx="3"><title>2026-11-27: 1</title></rect>
+<rect class="cell l3" x="117.00" y="299" width="11" height="11" rx="3"><title>2026-11-28: 9</title></rect>
+<rect class="cell l3" x="135.00" y="299" width="11" height="11" rx="3"><title>2026-11-29: 9</title></rect>
+<rect class="cell l0" x="81.00" y="312" width="11" height="11" rx="3"><title>2026-11-30: 0</title></rect>
+<text class="secondary" x="26" y="321" font-weight="500">Dec</text>
+<rect class="cell l1" x="99.00" y="312" width="11" height="11" rx="3"><title>2026-12-01: 3</title></rect>
+<rect class="cell l2" x="117.00" y="312" width="11" height="11" rx="3"><title>2026-12-02: 8</title></rect>
+<rect class="cell l2" x="135.00" y="312" width="11" height="11" rx="3"><title>2026-12-03: 8</title></rect>
+<rect class="cell l1" x="81.00" y="325" width="11" height="11" rx="3"><title>2026-12-04: 1</title></rect>
+<rect class="cell l2" x="99.00" y="325" width="11" height="11" rx="3"><title>2026-12-05: 7</title></rect>
+<rect class="cell l2" x="117.00" y="325" width="11" height="11" rx="3"><title>2026-12-06: 8</title></rect>
+<rect class="cell l0" x="135.00" y="325" width="11" height="11" rx="3"><title>2026-12-07: 0</title></rect>
+<rect class="cell l4" x="81.00" y="338" width="11" height="11" rx="3"><title>2026-12-08: 12</title></rect>
+<rect class="cell l0" x="99.00" y="338" width="11" height="11" rx="3"><title>2026-12-09: 0</title></rect>
+<rect class="cell l3" x="117.00" y="338" width="11" height="11" rx="3"><title>2026-12-10: 9</title></rect>
+<rect class="cell l4" x="135.00" y="338" width="11" height="11" rx="3"><title>2026-12-11: 13</title></rect>
+<rect class="cell l1" x="81.00" y="351" width="11" height="11" rx="3"><title>2026-12-12: 1</title></rect>
+<rect class="cell l4" x="99.00" y="351" width="11" height="11" rx="3"><title>2026-12-13: 12</title></rect>
+<rect class="cell l3" x="117.00" y="351" width="11" height="11" rx="3"><title>2026-12-14: 10</title></rect>
+<text class="secondary" x="26" y="385">Less</text>
+<rect class="cell l0" x="67.00" y="376" width="11" height="11" rx="3"></rect>
+<rect class="cell l1" x="83.00" y="376" width="11" height="11" rx="3"></rect>
+<rect class="cell l2" x="99.00" y="376" width="11" height="11" rx="3"></rect>
+<rect class="cell l3" x="115.00" y="376" width="11" height="11" rx="3"></rect>
+<rect class="cell l4" x="131.00" y="376" width="11" height="11" rx="3"></rect>
+<text class="secondary" x="188" y="385" text-anchor="end">More</text>
+<text class="secondary" x="107" y="402" text-anchor="middle" font-size="10">Public and private counts</text>
 </svg>
