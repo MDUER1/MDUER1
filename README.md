@@ -18,7 +18,12 @@ My main tech stack includes SQL, R, Python and C++ along with their associated l
 
 I work well independently but excel in collaborative environments.
 
-📌 [Explore my public repositories](https://github.com/MDUER1?tab=repositories).
+📌 **Featured projects**
+
+- [csv-insight](https://github.com/MDUER1/csv-insight): Python tool for profiling and validating CSV data.
+- [ecom-dwh-medallion](https://github.com/MDUER1/ecom-dwh-medallion): SQL data warehouse for e-commerce analytics.
+
+[View all public repositories](https://github.com/MDUER1?tab=repositories)
 
 And if you'd like to connect - reach out on LinkedIn or Gmail.
 
