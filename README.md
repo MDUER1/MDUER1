@@ -26,27 +26,3 @@ I work well independently but excel in collaborative environments.
 [View all public repositories](https://github.com/MDUER1?tab=repositories)
 
 And if you'd like to connect - reach out on LinkedIn or Gmail.
-
-I'm always looking for new opportunities🚀!
-
-Fun Facts:
-- 👨‍🍳 I enjoy cooking.
-- ☕ I like tea with milk.
-- 🏋️‍♂️ Lifting and running is my jam.
-- 🤠 Love spending time with friends and family!
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
